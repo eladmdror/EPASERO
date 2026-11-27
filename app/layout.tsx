@@ -60,6 +60,12 @@ export const metadata: Metadata = {
   openGraph: {
     images: ['/og-image.webp'],
   },
+  // Google Search Console ownership (URL-prefix property, HTML-tag method),
+  // requested by the team 2026-11-27. The same token works as a DNS TXT record
+  // if a Domain property is wanted later. Removing it un-verifies the property.
+  verification: {
+    google: '5gA0MM9O2XM-utLLhv2Vx7BBtoHRduxE9NZ8lMrtNaI',
+  },
 }
 
 export default function RootLayout({
